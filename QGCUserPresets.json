@@ -48,9 +48,10 @@
       "displayName": "Don: Linux Debug",
       "inherits": ["Linux-arm64-debug", "don-base"],
       "binaryDir": "${sourceDir}/build/don-linux-debug",
-      "toolchainFile": "$env{HOME}/Qt/6.12.0/gcc_arm64/lib/cmake/Qt6/qt.toolchain.cmake",
+      "toolchainFile": "$env{HOME}/Qt/6.12.1/gcc_arm64/lib/cmake/Qt6/qt.toolchain.cmake",
       "cacheVariables": {
-        "QT_HOST_PATH": "$env{HOME}/Qt/6.12.0/gcc_arm64",
+        "QT_HOST_PATH": "$env{HOME}/Qt/6.12.1/gcc_arm64",
+        "QGC_QT_MAXIMUM_VERSION": "6.12.1",
         "QGC_BUILD_TESTING": "ON"
       }
     },
@@ -59,9 +60,10 @@
       "displayName": "Don: Linux Release",
       "inherits": ["Linux-arm64", "don-base"],
       "binaryDir": "${sourceDir}/build/don-linux-release",
-      "toolchainFile": "$env{HOME}/Qt/6.12.0/gcc_arm64/lib/cmake/Qt6/qt.toolchain.cmake",
+      "toolchainFile": "$env{HOME}/Qt/6.12.1/gcc_arm64/lib/cmake/Qt6/qt.toolchain.cmake",
       "cacheVariables": {
-        "QT_HOST_PATH": "$env{HOME}/Qt/6.12.0/gcc_arm64"
+        "QT_HOST_PATH": "$env{HOME}/Qt/6.12.1/gcc_arm64",
+        "QGC_QT_MAXIMUM_VERSION": "6.12.1"
       }
     },
     {
